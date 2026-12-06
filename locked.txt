@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+d58fc879666fad18bf7e22f6371e81f5c9d40fce7aada3c2c93ed690be3f3fe0  Theorems/PonceletSteinerTheorem/A.lean
+603610807e1ef97e056e55b486d94d3971b26e5e8fe122ca782905dc7fe0cd87  Theorems/PonceletSteinerTheorem/B.lean
+390c70feefc035a7d2556bcb218fc909b1672e0ba3f2ba6e17fe44315784ef03  Theorems/PonceletSteinerTheorem/Equiv.lean
