@@ -51,9 +51,9 @@ Mapping (source → Lean):
 * "a single circle and its centre are given" → `Γ : Sphere Plane`, `0 < Γ.radius`; the centre
   `Γ.center` is a given point, and `Γ` counts as drawn in both settings
 * the given points of the construction problem → an arbitrary `S : Set Plane`
-* `¬ Collinear ℝ (insert Γ.center S)`: non-degeneracy. NOT in the issue notes; raised on the
-  issue. Without it the equality is false: `S = {p}`, `p ≠ Γ.center` gives only four collinear
-  points by straightedge, while the compass gives points off the line `Γ.center p`.
+* "S ∪ {O} is not contained in any single line" (non-degeneracy hypothesis, issue notes as
+  amended by Hilbert 2026-12-06) → `¬ Collinear ℝ (insert Γ.center S)`. Without it the equality
+  is false (`S = {p}`, `p ≠ Γ.center`: straightedge stays on the line `Γ.center p`, compass leaves it).
 -/
 def Statement : Prop :=
   ∀ (S : Set Plane) (Γ : Sphere Plane), 0 < Γ.radius →
